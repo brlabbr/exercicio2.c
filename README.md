@@ -1,1 +1,1 @@
-# exercicio2.c
+# exemplo1.c
